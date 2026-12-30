@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 rows accepted; required fields valid.,PASS: 160 rows validated.,PASS,Validation function output; shape and missing-value checks.
+T02,Missing or empty input,Empty input rejected with ValueError.,PASS: Input data is empty.,PASS,ValueError displayed by validation function.
+T03,Constraint violation,Negative units rejected with ValueError.,PASS: Units must be non-negative.,PASS,ValueError displayed by validation function.
